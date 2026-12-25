@@ -42,6 +42,32 @@ header .language-switch a{display:inline-block;border:1px solid #64949b;border-r
   margin: 0;
 }
 
+html {
+  scroll-padding-top: calc(var(--site-header-height, 260px) + 16px);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fffaf2;
+  box-shadow: 0 4px 16px #1026301a;
+}
+
+header .brand {
+  min-width: 0;
+  max-width: 100%;
+}
+
+header .brand .brand-emblem {
+  flex-shrink: 0;
+}
+
+header .brand strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .contact-actions {
   display: flex;
   align-items: center;
