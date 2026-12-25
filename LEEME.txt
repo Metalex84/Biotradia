@@ -1,0 +1,4 @@
+BIOTRAD 0.12 — revisión SEO
+Descomprimir todo y abrir index.html, o ejecutar python -m http.server 8000 en esta carpeta. Rutas /, /en/, /fr/.
+Previsualización noindex,nofollow. Cuando el dominio HTTPS definitivo esté confirmado, ejecutar preparar_publicacion.py con ese dominio sobre una copia, para generar canonical, hreflang recíprocos, Open Graph URL e imagen, sitemap y robots de producción. No ejecutar antes de aprobar publicación.
+Pendiente: Lighthouse, W3C, Schema Validator, Safari, enlaces externos, licencias, fotografía y AlphaFold. Keywords preliminares sin datos de volumen.

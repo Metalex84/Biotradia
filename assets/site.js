@@ -1,0 +1,1 @@
+document.querySelectorAll("button.beware").forEach(b=>b.addEventListener("click",()=>{const h=document.getElementById("humor");h.hidden=!h.hidden;b.setAttribute("aria-expanded",String(!h.hidden));if(!h.hidden)h.scrollIntoView({block:"start"});}));
