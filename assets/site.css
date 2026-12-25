@@ -27,19 +27,33 @@ header .language-switch a{display:inline-block;border:1px solid #64949b;border-r
   color: #713544;
 }
 
-#expertise .card--compact {
+#expertise .card--wide {
   grid-column: 1 / -1;
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  padding: 20px 32px;
 }
 
-#expertise .card--compact:before,
-#expertise .card--compact h3,
-#expertise .card--compact p {
-  margin: 0;
+.science-art .science-link {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 12px 20px;
+  border: 1px solid #102630;
+  border-radius: 4px;
+  background: #102630;
+  color: #fffdf8;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.science-art .science-link:hover {
+  background: #234653;
+  text-decoration: none;
+}
+
+.science-art small {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 html {
@@ -117,10 +131,6 @@ header .brand strong {
 }
 
 @media (max-width: 720px) {
-  #expertise .card--compact {
-    padding: 20px 24px;
-  }
-
   .contact-guide {
     padding: 20px;
   }
